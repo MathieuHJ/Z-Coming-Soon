@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Z - Coming Soon</title>
+    <meta
+      name="description"
+      content="Z is privacy infrastructure for programmable finance. Private execution, verifiable outcomes, selective disclosure."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500&family=Open+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise-layer" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a href="#hero" class="logo" aria-label="Z home">
+          <img src="assets/logo-white.svg" alt="Z" />
+        </a>
+
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span>Coming Soon</span>
+        </div>
+
+        <nav class="main-nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#principles">Principles</a>
+          <a href="#builder">Agent Hub</a>
+        </nav>
+
+        <a class="header-cta" href="#waitlist">Join Waitlist</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero section" data-reveal>
+        <div class="shell hero-inner">
+          <h1 class="hero-title">Coming<br />soon</h1>
+          <div class="hero-mark-wrap" data-magnet="hero">
+            <img
+              class="hero-mark"
+              src="assets/blurred-z-shape.svg"
+              alt="Blurred Z shape"
+            />
+          </div>
+          <a class="scroll-cue" href="#market" aria-label="Scroll to next section">
+            <span></span>
+          </a>
+        </div>
+      </section>
+
+      <section id="market" class="market section" data-reveal>
+        <div class="shell market-inner">
+          <div class="market-stack">
+            <h2 class="market-title">
+              <span class="line-1">The privacy market</span>
+              <span class="line-2">for humans and agents</span>
+            </h2>
+            <div
+              class="pixel-field pixel-field--market"
+              data-pixel-field="market"
+              data-cols="30"
+              data-rows="7"
+              aria-hidden="true"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about section" data-reveal>
+        <div class="shell about-inner">
+          <div class="portrait-wrap">
+            <img src="assets/portrait-custom.png" alt="Obfuscated portrait" class="portrait" />
+            <div
+              class="pixel-field pixel-field--portrait"
+              data-pixel-field="portrait"
+              data-cols="14"
+              data-rows="15"
+              aria-hidden="true"
+            ></div>
+          </div>
+
+          <div class="about-copy">
+            <h3 class="scroll-gradient-text" data-scroll-fill>
+              <span class="reveal-line">Z is privacy infrastructure for agentic finance.</span>
+              <span class="reveal-line">Private. Simple. Unlimited.</span>
+            </h3>
+          </div>
+        </div>
+      </section>
+
+      <section id="principles" class="principles section" data-reveal>
+        <p class="bg-word">Principles</p>
+        <div class="shell">
+          <div class="principles-card panel">
+            <div class="principles-head">
+              <h2>Z Principles</h2>
+              <a href="#waitlist">How it works <span aria-hidden="true">●</span></a>
+            </div>
+
+            <ul class="principle-list">
+              <li class="principle-row">
+                <span class="num-circle">01</span>
+                <h3>Agent-first</h3>
+                <p>AI agents need tailored rails: high performance, low cost, and privacy preserved. Z delivers the vertically integrated stack designed for how agents actually operate.</p>
+              </li>
+              <li class="principle-row">
+                <span class="num-circle">02</span>
+                <h3>Programmable privacy</h3>
+                <p>Zero-knowledge proofs meet EVM smart contracts. Prove what you need to. Reveal nothing else.</p>
+              </li>
+              <li class="principle-row">
+                <span class="num-circle">03</span>
+                <h3>Vertically integrated</h3>
+                <p>Private USDZ stablecoin. ZEC liquid staking (stZEC). Z Trade. Z Lend. And more. Each one plugs into the next for easy agentic use across the Zcosystem.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="waitlist" class="waitlist section" data-reveal>
+        <div class="shell waitlist-inner">
+          <div class="waitlist-copy">
+            <p class="waitlist-kicker">Join the ZCosystem</p>
+            <h2>Stay<br />Informed</h2>
+            <p>
+              Low volume, high signal updates on protocol development and testnet access.
+            </p>
+          </div>
+
+          <form class="waitlist-form" action="#" method="post" novalidate>
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+            <p class="interest-label">I'm interested as a... (Optional)</p>
+            <div class="interest-options" role="group" aria-label="Interest options">
+              <button type="button" data-interest="builder">Builder</button>
+              <button type="button" data-interest="community">Community</button>
+              <button type="button" data-interest="validator">Validator</button>
+              <button type="button" data-interest="investor">Investor</button>
+            </div>
+
+            <button type="submit">Join Waitlist</button>
+            <p class="privacy-note">We respect your privacy. No spam, ever.</p>
+          </form>
+        </div>
+      </section>
+
+      <section id="builder" class="builder section" data-reveal>
+        <div class="shell">
+          <div class="builder-card panel" data-magnet="builder">
+            <div class="builder-bg">
+              <img src="assets/cta-bg.png" alt="Portrait visual" />
+            </div>
+            <div class="builder-blur-layer" data-cutout-layer></div>
+            <div class="builder-content">
+              <h2>
+                Programmable privacy
+                <span>is coming.</span>
+              </h2>
+              <a href="#waitlist">Agent Hub</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="social" class="social section" data-reveal>
+        <div class="shell social-inner">
+          <p class="bg-word">Socials</p>
+          <div class="social-foreground">
+            <div class="social-grid" role="list" aria-label="Social links">
+              <a role="listitem" href="#" aria-label="X"><img src="assets/icon-x.svg" alt="" /></a>
+              <a role="listitem" href="#" aria-label="Discord"><img src="assets/icon-discord.svg" alt="" /></a>
+              <a role="listitem" href="#" aria-label="Telegram"><img src="assets/icon-telegram.svg" alt="" /></a>
+              <a role="listitem" href="#" aria-label="LinkedIn"><img src="assets/icon-linkedin.svg" alt="" /></a>
+            </div>
+            <a class="social-cta" href="#waitlist">Join Waitlist</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-top">
+        <div>
+          <img src="assets/logo-white.svg" alt="Z" class="footer-logo" />
+          <p>
+            Z is privacy infrastructure for programmable finance. Execution without exposure.
+          </p>
+        </div>
+
+        <div>
+          <h3>Resources</h3>
+          <a href="#">Documentation</a>
+          <a href="#">Litepaper</a>
+          <a href="#">Audit reports</a>
+          <a href="#">Brand kit</a>
+        </div>
+
+        <div>
+          <h3>Community</h3>
+          <div class="footer-social">
+            <a href="#" aria-label="X"><img src="assets/icon-x.svg" alt="" /></a>
+            <a href="#" aria-label="Discord"><img src="assets/icon-discord.svg" alt="" /></a>
+            <a href="#" aria-label="Telegram"><img src="assets/icon-telegram.svg" alt="" /></a>
+            <a href="#" aria-label="Medium"><img src="assets/icon-medium.svg" alt="" /></a>
+            <a href="#" aria-label="YouTube"><img src="assets/icon-youtube.svg" alt="" /></a>
+            <a href="#" aria-label="LinkedIn"><img src="assets/icon-linkedin.svg" alt="" /></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="shell footer-bottom">
+        <p>© 2026 Z Protocol. All rights reserved.</p>
+        <div>
+          <a href="#">Security</a>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
