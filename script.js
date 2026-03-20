@@ -328,7 +328,7 @@ function setupBuilderCutout() {
   const blurLayer = document.querySelector("[data-cutout-layer]");
   if (!card || !blurLayer || reduceMotion) return;
 
-  const state = { x: 26, y: 42, tx: 26, ty: 42 };
+  const state = { x: 31, y: 47, tx: 31, ty: 47 };
   let raf = 0;
 
   const tick = () => {
@@ -353,8 +353,8 @@ function setupBuilderCutout() {
     "pointermove",
     (event) => {
       const rect = card.getBoundingClientRect();
-      state.tx = clamp(((event.clientX - rect.left) / rect.width) * 100, 16, 42);
-      state.ty = clamp(((event.clientY - rect.top) / rect.height) * 100, 24, 66);
+      state.tx = clamp(((event.clientX - rect.left) / rect.width) * 100, 20, 46);
+      state.ty = clamp(((event.clientY - rect.top) / rect.height) * 100, 30, 68);
       ensureTick();
     },
     { passive: true }
@@ -363,8 +363,8 @@ function setupBuilderCutout() {
   card.addEventListener(
     "pointerleave",
     () => {
-      state.tx = 26;
-      state.ty = 42;
+      state.tx = 31;
+      state.ty = 47;
       ensureTick();
     },
     { passive: true }
